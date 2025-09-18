@@ -1,0 +1,31 @@
+commit 77d9b30af8e9141d55983360aba7857d81ba0bac
+Author: davidcruzzy03 <davidsamuelcruz03@gmail.com>
+Date:   Thu Sep 18 14:28:02 2025 -0400
+
+    Revert "Added newfile.txt"
+    
+    This reverts commit fb39728fdfc8bd3cdb02ebf6e6efe559e8d13d9f.
+
+commit fb39728fdfc8bd3cdb02ebf6e6efe559e8d13d9f
+Author: davidcruzzy03 <davidsamuelcruz03@gmail.com>
+Date:   Thu Sep 18 14:26:26 2025 -0400
+
+    Added newfile.txt
+
+commit 06a5894f6e8650db159fc79d544043974b96b57d
+Author: davidcruzzy03 <davidsamuelcruz03@gmail.com>
+Date:   Thu Sep 18 14:25:29 2025 -0400
+
+    Edited hostname with comment
+
+commit a550e797e512ff20b6b21cfa7f9fd48fab38ab65
+Author: davidcruzzy03 <davidsamuelcruz03@gmail.com>
+Date:   Thu Sep 18 14:16:24 2025 -0400
+
+    Added message to os-release
+
+commit 83e52a70a37a45aa9e5ca7a567ee1bd9c16a03f9
+Author: davidcruzzy03 <davidsamuelcruz03@gmail.com>
+Date:   Thu Sep 18 12:44:15 2025 -0400
+
+    Lab_3
